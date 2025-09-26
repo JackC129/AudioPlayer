@@ -1,0 +1,84 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    margin: 0;
+    background: pink;
+}
+
+.audio-player {
+  width: 400px;
+  margin: 20px;
+  padding: 30px;
+  border: 3px solid black;
+  border-radius: 5px;
+  background: #f7c8f5;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding: 10px;
+  border-top: 3px solid black;
+}
+
+.progress {
+  height: 10px;
+  background-color: #9ac8e6;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.progress-bar {
+  width: 0;
+  height: 100%;
+  background-color: #46b063;
+  border-radius: 10px;
+}
+
+.time-display {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+#current-time,
+#total-time {
+  margin-right: 5px;
+  font-family: "Madimi One";
+
+}
+#play-pause-button {
+  width: 30px;
+  height: auto;
+}
+.album-img img {
+  width: 400px; 
+  height: auto; 
+}
+
+input[type="range"] {
+  -webkit-appearance: none; 
+  width: 50%; 
+  height: 10px; 
+  background-color: #49adeb; 
+  border-radius: 5px; 
+  outline: none; 
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; 
+  width: 20px; 
+  height: 20px; 
+  background-color: #46b063; 
+  border-radius: 50%; 
+  cursor: pointer; 
+}
+
+.name {
+  font-family: "Madimi One";
+  font-size: 20px;
+  line-height: 5px;
+}

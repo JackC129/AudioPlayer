@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Audio Player</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Madimi One" rel="stylesheet">
+</head>
+<body>
+    <div class="audio-player">
+        <div class="album-img">
+          <img src="https://cdn.glitch.global/429c2894-b362-42ec-a308-6a480b91bd94/rbtu.jpeg?v=1709307561704">
+        </div>
+        <audio id="audio">
+            <source src="https://cdn.glitch.global/429c2894-b362-42ec-a308-6a480b91bd94/RunBackToYou_LayLauv.mp3?v=1709307565290" type="audio/mpeg">
+        </audio>
+        <div class="name">
+          <p>Run Back To You</p><small>by</small><p>LAY and Lauv</p>
+        </div>
+        <div class="controls">
+            <img id="play-pause-button" src="https://cdn.glitch.global/429c2894-b362-42ec-a308-6a480b91bd94/playb.png?v=1709307558524" alt="Play Button">
+            <input type="range" id="volume-control" min="0" max="1" step="0.01" value="1">
+        </div>
+        <div class="progress">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="time-display">
+            <span id="current-time">0:00</span> / <span id="total-time">0:00</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
